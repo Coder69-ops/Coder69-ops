@@ -60,6 +60,13 @@ I ship end to end: product design, frontend, API, database, deployment. Currentl
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+**[ShopSync](https://shopsyncbd.com)** — flagship. Commerce platform for Bangladeshi merchants: storefront, orders, POS, inbox, marketing, payments. Next.js · NestJS · Prisma · PostgreSQL · BullMQ.
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[buildflow-portfolio](https://github.com/Coder69-ops/buildflow-portfolio)**
@@ -89,12 +96,10 @@ Flutter earning app — mini-games, ad rewards, withdrawals.
 </tr>
 </table>
 
-## GitHub in numbers
+## Contribution graph
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Coder69-ops&show_icons=true&hide_border=true&bg_color=FAF6EF&title_color=1E3D34&text_color=3A3A36&icon_color=A8542F&count_private=true" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Coder69-ops&layout=compact&hide_border=true&bg_color=FAF6EF&title_color=1E3D34&text_color=3A3A36&langs_count=6" alt="Top languages" height="165" />
 
 <br />
 
