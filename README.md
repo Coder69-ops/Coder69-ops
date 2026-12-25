@@ -89,8 +89,8 @@ Mobile attendance tracking with Firebase integration.
 </td>
 <td width="50%" valign="top">
 
-**[pocket_payout_bd](https://github.com/Coder69-ops/pocket_payout_bd)**
-Flutter earning app — mini-games, ad rewards, withdrawals.
+**[VerifEye](https://github.com/Coder69-ops/VerifEye)**
+Trust-verification tool for the post-truth era — Flutter, Dart, FastAPI.
 
 </td>
 </tr>
