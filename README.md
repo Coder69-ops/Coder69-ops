@@ -4,9 +4,10 @@
 
 <br />
 
-<a href="https://shopsyncbd.com"><img src="https://img.shields.io/badge/ShopSync-shopsyncbd.com-1E3D34?style=flat-square&logo=shopify&logoColor=FAF6EF" alt="ShopSync" /></a>
-<img src="https://img.shields.io/badge/Khulna-Bangladesh-1E3D34?style=flat-square&logo=googlemaps&logoColor=FAF6EF" alt="Khulna, Bangladesh" />
-<img src="https://img.shields.io/github/followers/Coder69-ops?style=flat-square&color=1E3D34&labelColor=1E3D34&logo=github&logoColor=white" alt="GitHub followers" />
+<a href="https://shopsyncbd.com"><img src="https://img.shields.io/badge/ShopSync-shopsyncbd.com-183029?style=flat-square&logo=shopify&logoColor=FAF6EF" alt="ShopSync" /></a>
+<img src="https://img.shields.io/badge/Khulna-Bangladesh-183029?style=flat-square&logo=googlemaps&logoColor=FAF6EF" alt="Khulna, Bangladesh" />
+<img src="https://img.shields.io/github/followers/Coder69-ops?style=flat-square&color=183029&labelColor=183029&logo=github&logoColor=white" alt="GitHub followers" />
+<a href="mailto:founder@shopsyncbd.com"><img src="https://img.shields.io/badge/founder%40shopsyncbd.com-183029?style=flat-square&logo=gmail&logoColor=C9A96A" alt="Email" /></a>
 
 </div>
 
@@ -41,18 +42,18 @@ I ship end to end: product design, frontend, API, database, deployment. Currentl
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/TypeScript-1E3D34?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Next.js-1E3D34?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/React-1E3D34?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/NestJS-1E3D34?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS" />
-<img src="https://img.shields.io/badge/Prisma-1E3D34?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/PostgreSQL-1E3D34?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Redis-1E3D34?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-1E3D34?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Flutter-1E3D34?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
-<img src="https://img.shields.io/badge/Python-1E3D34?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
-<img src="https://img.shields.io/badge/Docker-1E3D34?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
-<img src="https://img.shields.io/badge/GitHub_Actions-1E3D34?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/TypeScript-183029?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Next.js-183029?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-183029?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/NestJS-183029?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS" />
+<img src="https://img.shields.io/badge/Prisma-183029?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+<img src="https://img.shields.io/badge/PostgreSQL-183029?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Redis-183029?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-183029?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Flutter-183029?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
+<img src="https://img.shields.io/badge/Python-183029?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
+<img src="https://img.shields.io/badge/Docker-183029?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+<img src="https://img.shields.io/badge/GitHub_Actions-183029?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
 
 </div>
 
